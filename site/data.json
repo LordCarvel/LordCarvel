@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:28:45.650164-03:00",
+  "updated_at": "2026-12-08T18:27:27.760296-03:00",
   "profile": {
     "name": "Carvel",
     "role": "Desenvolvimento backend com Java",
@@ -2437,8 +2437,8 @@
       {
         "name": "JavaScript",
         "total_seconds": 347026.06,
-        "ai_coding_seconds": 221304.371,
-        "manual_coding_seconds": 125721.689,
+        "ai_coding_seconds": "221304.371000",
+        "manual_coding_seconds": "125721.689000",
         "percent": 34.7,
         "digital": "96:23",
         "decimal": "96.38",
@@ -2449,8 +2449,8 @@
       {
         "name": "Java",
         "total_seconds": 288421.827,
-        "ai_coding_seconds": 101026.408,
-        "manual_coding_seconds": 187395.419,
+        "ai_coding_seconds": "101026.408000",
+        "manual_coding_seconds": "187395.419000",
         "percent": 28.84,
         "digital": "80:07",
         "decimal": "80.12",
@@ -2461,8 +2461,8 @@
       {
         "name": "CSS",
         "total_seconds": 103335.357,
-        "ai_coding_seconds": 51608.937,
-        "manual_coding_seconds": 51726.42,
+        "ai_coding_seconds": "51608.937000",
+        "manual_coding_seconds": "51726.420000",
         "percent": 10.33,
         "digital": "28:42",
         "decimal": "28.70",
@@ -2473,8 +2473,8 @@
       {
         "name": "Other",
         "total_seconds": 72405.138,
-        "ai_coding_seconds": 67576.78,
-        "manual_coding_seconds": 0.0,
+        "ai_coding_seconds": "67576.780000",
+        "manual_coding_seconds": "0.000000",
         "percent": 7.24,
         "digital": "20:06",
         "decimal": "20.10",
@@ -2485,8 +2485,8 @@
       {
         "name": "Markdown",
         "total_seconds": 62426.63,
-        "ai_coding_seconds": 58632.7,
-        "manual_coding_seconds": 3793.93,
+        "ai_coding_seconds": "58632.700000",
+        "manual_coding_seconds": "3793.930000",
         "percent": 6.24,
         "digital": "17:20",
         "decimal": "17.33",
@@ -2497,8 +2497,8 @@
       {
         "name": "JSON",
         "total_seconds": 23278.384,
-        "ai_coding_seconds": 16530.445,
-        "manual_coding_seconds": 6747.939,
+        "ai_coding_seconds": "16530.445000",
+        "manual_coding_seconds": "6747.939000",
         "percent": 2.33,
         "digital": "6:27",
         "decimal": "6.45",
@@ -2509,8 +2509,8 @@
       {
         "name": "HTML",
         "total_seconds": 21410.872,
-        "ai_coding_seconds": 5353.882,
-        "manual_coding_seconds": 16056.99,
+        "ai_coding_seconds": "5353.882000",
+        "manual_coding_seconds": "16056.990000",
         "percent": 2.14,
         "digital": "5:56",
         "decimal": "5.93",
@@ -2521,8 +2521,8 @@
       {
         "name": "PowerShell",
         "total_seconds": 16773.988,
-        "ai_coding_seconds": 16773.988,
-        "manual_coding_seconds": 0.0,
+        "ai_coding_seconds": "16773.988000",
+        "manual_coding_seconds": "0.000000",
         "percent": 1.68,
         "digital": "4:39",
         "decimal": "4.65",
@@ -2533,8 +2533,8 @@
       {
         "name": "TypeScript",
         "total_seconds": 9629.815,
-        "ai_coding_seconds": 5119.91,
-        "manual_coding_seconds": 4509.905,
+        "ai_coding_seconds": "5119.910000",
+        "manual_coding_seconds": "4509.905000",
         "percent": 0.96,
         "digital": "2:40",
         "decimal": "2.67",
@@ -2545,8 +2545,8 @@
       {
         "name": "SQL",
         "total_seconds": 9079.846,
-        "ai_coding_seconds": 7760.775,
-        "manual_coding_seconds": 1319.071,
+        "ai_coding_seconds": "7760.775000",
+        "manual_coding_seconds": "1319.071000",
         "percent": 0.91,
         "digital": "2:31",
         "decimal": "2.52",
@@ -2557,8 +2557,8 @@
       {
         "name": "Text",
         "total_seconds": 8261.018,
-        "ai_coding_seconds": 7904.289,
-        "manual_coding_seconds": 356.729,
+        "ai_coding_seconds": "7904.289000",
+        "manual_coding_seconds": "356.729000",
         "percent": 0.83,
         "digital": "2:17",
         "decimal": "2.28",
@@ -2569,8 +2569,8 @@
       {
         "name": "YAML",
         "total_seconds": 8051.266,
-        "ai_coding_seconds": 7249.845,
-        "manual_coding_seconds": 801.421,
+        "ai_coding_seconds": "7249.845000",
+        "manual_coding_seconds": "801.421000",
         "percent": 0.81,
         "digital": "2:14",
         "decimal": "2.23",
@@ -2581,8 +2581,8 @@
       {
         "name": "HTTP Request",
         "total_seconds": 8047.981,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 8047.981,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "8047.981000",
         "percent": 0.8,
         "digital": "2:14",
         "decimal": "2.23",
@@ -2593,8 +2593,8 @@
       {
         "name": "XML",
         "total_seconds": 4234.609,
-        "ai_coding_seconds": 1835.755,
-        "manual_coding_seconds": 2398.854,
+        "ai_coding_seconds": "1835.755000",
+        "manual_coding_seconds": "2398.854000",
         "percent": 0.42,
         "digital": "1:10",
         "decimal": "1.17",
@@ -2605,8 +2605,8 @@
       {
         "name": "Git Config",
         "total_seconds": 3334.494,
-        "ai_coding_seconds": 3323.44,
-        "manual_coding_seconds": 11.054,
+        "ai_coding_seconds": "3323.440000",
+        "manual_coding_seconds": "11.054000",
         "percent": 0.33,
         "digital": "0:55",
         "decimal": "0.92",
@@ -2617,8 +2617,8 @@
       {
         "name": "Python",
         "total_seconds": 3239.336,
-        "ai_coding_seconds": 3239.336,
-        "manual_coding_seconds": 0.0,
+        "ai_coding_seconds": "3239.336000",
+        "manual_coding_seconds": "0.000000",
         "percent": 0.32,
         "digital": "0:53",
         "decimal": "0.88",
@@ -2629,8 +2629,8 @@
       {
         "name": "Java Properties",
         "total_seconds": 2756.285,
-        "ai_coding_seconds": 2284.076,
-        "manual_coding_seconds": 472.209,
+        "ai_coding_seconds": "2284.076000",
+        "manual_coding_seconds": "472.209000",
         "percent": 0.28,
         "digital": "0:45",
         "decimal": "0.75",
@@ -2641,8 +2641,8 @@
       {
         "name": "Git",
         "total_seconds": 1812.424,
-        "ai_coding_seconds": 154.044,
-        "manual_coding_seconds": 1658.38,
+        "ai_coding_seconds": "154.044000",
+        "manual_coding_seconds": "1658.380000",
         "percent": 0.18,
         "digital": "0:30",
         "decimal": "0.50",
@@ -2653,8 +2653,8 @@
       {
         "name": "Batchfile",
         "total_seconds": 1596.157,
-        "ai_coding_seconds": 1585.623,
-        "manual_coding_seconds": 10.534,
+        "ai_coding_seconds": "1585.623000",
+        "manual_coding_seconds": "10.534000",
         "percent": 0.16,
         "digital": "0:26",
         "decimal": "0.43",
@@ -2665,8 +2665,8 @@
       {
         "name": "Bash",
         "total_seconds": 1181.382,
-        "ai_coding_seconds": 832.675,
-        "manual_coding_seconds": 348.707,
+        "ai_coding_seconds": "832.675000",
+        "manual_coding_seconds": "348.707000",
         "percent": 0.12,
         "digital": "0:19",
         "decimal": "0.32",
@@ -2677,8 +2677,8 @@
       {
         "name": "Kotlin",
         "total_seconds": 1038.573,
-        "ai_coding_seconds": 1034.632,
-        "manual_coding_seconds": 3.941,
+        "ai_coding_seconds": "1034.632000",
+        "manual_coding_seconds": "3.941000",
         "percent": 0.1,
         "digital": "0:17",
         "decimal": "0.28",
@@ -2689,8 +2689,8 @@
       {
         "name": "Docker",
         "total_seconds": 919.342,
-        "ai_coding_seconds": 919.342,
-        "manual_coding_seconds": 0.0,
+        "ai_coding_seconds": "919.342000",
+        "manual_coding_seconds": "0.000000",
         "percent": 0.09,
         "digital": "0:15",
         "decimal": "0.25",
@@ -2701,8 +2701,8 @@
       {
         "name": "Image (svg)",
         "total_seconds": 680.305,
-        "ai_coding_seconds": 680.305,
-        "manual_coding_seconds": 0.0,
+        "ai_coding_seconds": "680.305000",
+        "manual_coding_seconds": "0.000000",
         "percent": 0.07,
         "digital": "0:11",
         "decimal": "0.18",
@@ -2713,8 +2713,8 @@
       {
         "name": "Properties",
         "total_seconds": 560.383,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 560.383,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "560.383000",
         "percent": 0.06,
         "digital": "0:09",
         "decimal": "0.15",
@@ -2725,8 +2725,8 @@
       {
         "name": "TOML",
         "total_seconds": 361.537,
-        "ai_coding_seconds": 344.641,
-        "manual_coding_seconds": 16.896,
+        "ai_coding_seconds": "344.641000",
+        "manual_coding_seconds": "16.896000",
         "percent": 0.04,
         "digital": "0:06",
         "decimal": "0.10",
@@ -2737,8 +2737,8 @@
       {
         "name": "GitIgnore file",
         "total_seconds": 92.965,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 92.965,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "92.965000",
         "percent": 0.01,
         "digital": "0:01",
         "decimal": "0.02",
@@ -2749,8 +2749,8 @@
       {
         "name": "TSConfig",
         "total_seconds": 19.541,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 19.541,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "19.541000",
         "percent": 0.0,
         "digital": "0:00",
         "decimal": "0.00",
@@ -2761,8 +2761,8 @@
       {
         "name": "Sqlite Database File",
         "total_seconds": 4.811,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 4.811,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "4.811000",
         "percent": 0.0,
         "digital": "0:00",
         "decimal": "0.00",
@@ -2773,8 +2773,8 @@
       {
         "name": "CLASS",
         "total_seconds": 2.675,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 2.675,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "2.675000",
         "percent": 0.0,
         "digital": "0:00",
         "decimal": "0.00",
@@ -2785,8 +2785,8 @@
       {
         "name": "CSV",
         "total_seconds": 2.608,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 2.608,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "2.608000",
         "percent": 0.0,
         "digital": "0:00",
         "decimal": "0.00",
@@ -2797,8 +2797,8 @@
       {
         "name": "Cookie storage file",
         "total_seconds": 0.078,
-        "ai_coding_seconds": 0.0,
-        "manual_coding_seconds": 0.078,
+        "ai_coding_seconds": "0.000000",
+        "manual_coding_seconds": "0.078000",
         "percent": 0.0,
         "digital": "0:00",
         "decimal": "0.00",
@@ -2807,6 +2807,6 @@
         "minutes": 0
       }
     ],
-    "updated_at": "2026-12-08T01:28:45.650164-03:00"
+    "updated_at": "2026-12-08T18:27:27.760296-03:00"
   }
 }
