@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T04:40:35.810026-03:00",
+  "updated_at": "2026-12-11T23:36:39.608290-03:00",
   "profile": {
     "name": "Carvel",
     "role": "Desenvolvimento backend com Java",
@@ -2455,27 +2455,27 @@
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 60.805753559990706
+      "percent": 60.795795321822034
     },
     {
       "name": "Java",
-      "percent": 14.540322571851346
+      "percent": 14.514619170101808
     },
     {
       "name": "CSS",
-      "percent": 11.094500183737939
+      "percent": 11.074888074445052
     },
     {
       "name": "TypeScript",
-      "percent": 9.671594332802293
+      "percent": 9.65449754052233
     },
     {
       "name": "Python",
-      "percent": 1.8383062524330283
+      "percent": 1.8350566186019022
     },
     {
       "name": "Outras",
-      "percent": 2.0495230991846833
+      "percent": 2.12514327450688
     }
   ],
   "wakatime": {
@@ -2855,6 +2855,6 @@
         "minutes": 0
       }
     ],
-    "updated_at": "2026-12-11T04:40:35.810026-03:00"
+    "updated_at": "2026-12-11T23:36:39.608290-03:00"
   }
 }
