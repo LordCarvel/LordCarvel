@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:36:39.608290-03:00",
+  "updated_at": "2026-12-12T15:33:05.801108-03:00",
   "profile": {
     "name": "Carvel",
     "role": "Desenvolvimento backend com Java",
@@ -68,7 +68,7 @@
     "mes": {
       "label": "Mês atual",
       "start": "2026-12-01",
-      "end": "2026-12-11",
+      "end": "2026-12-12",
       "contributions": 0,
       "commits": 0,
       "active_days": 0,
@@ -116,6 +116,10 @@
         {
           "date": "2026-12-11",
           "count": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0
         }
       ],
       "repositories": [],
@@ -128,7 +132,7 @@
     "bimestre": {
       "label": "Bimestre atual",
       "start": "2026-11-01",
-      "end": "2026-12-11",
+      "end": "2026-12-12",
       "contributions": 58,
       "commits": 57,
       "active_days": 5,
@@ -296,6 +300,10 @@
         {
           "date": "2026-12-11",
           "count": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0
         }
       ],
       "repositories": [
@@ -319,7 +327,7 @@
     "semestre": {
       "label": "Semestre atual",
       "start": "2026-07-01",
-      "end": "2026-12-11",
+      "end": "2026-12-12",
       "contributions": 246,
       "commits": 241,
       "active_days": 23,
@@ -979,6 +987,10 @@
         {
           "date": "2026-12-11",
           "count": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0
         }
       ],
       "repositories": [
@@ -1017,7 +1029,7 @@
     "ano": {
       "label": "Ano atual",
       "start": "2026-01-01",
-      "end": "2026-12-11",
+      "end": "2026-12-12",
       "contributions": 298,
       "commits": 291,
       "active_days": 39,
@@ -2401,6 +2413,10 @@
         {
           "date": "2026-12-11",
           "count": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0
         }
       ],
       "repositories": [
@@ -2455,27 +2471,27 @@
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 60.795795321822034
+      "percent": 60.7956960571682
     },
     {
       "name": "Java",
-      "percent": 14.514619170101808
+      "percent": 14.514595471281197
     },
     {
       "name": "CSS",
-      "percent": 11.074888074445052
+      "percent": 11.074869991863437
     },
     {
       "name": "TypeScript",
-      "percent": 9.65449754052233
+      "percent": 9.65448177709081
     },
     {
       "name": "Python",
-      "percent": 1.8350566186019022
+      "percent": 1.8350536224035792
     },
     {
       "name": "Outras",
-      "percent": 2.12514327450688
+      "percent": 2.125303080192774
     }
   ],
   "wakatime": {
@@ -2855,6 +2871,6 @@
         "minutes": 0
       }
     ],
-    "updated_at": "2026-12-11T23:36:39.608290-03:00"
+    "updated_at": "2026-12-12T15:33:05.801108-03:00"
   }
 }
