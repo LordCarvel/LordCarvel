@@ -28,28 +28,28 @@
 <details>
 <summary>Mês atual · 2 contribuições · 1 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=mes#activity"><img src="./assets/period-mes.svg" width="960" alt="Mês atual, 2026-12-01 a 2026-12-18: 2 contribuições, 1 commits e 1 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=mes#activity"><img src="./assets/period-mes.svg" width="960" alt="Mês atual, 2026-12-01 a 2026-12-19: 2 contribuições, 1 commits e 1 dias ativos." /></a></p>
 
 </details>
 
 <details>
 <summary>Bimestre atual · 60 contribuições · 58 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=bimestre#activity"><img src="./assets/period-bimestre.svg" width="960" alt="Bimestre atual, 2026-11-01 a 2026-12-18: 60 contribuições, 58 commits e 6 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=bimestre#activity"><img src="./assets/period-bimestre.svg" width="960" alt="Bimestre atual, 2026-11-01 a 2026-12-19: 60 contribuições, 58 commits e 6 dias ativos." /></a></p>
 
 </details>
 
 <details>
 <summary>Semestre atual · 248 contribuições · 242 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=semestre#activity"><img src="./assets/period-semestre.svg" width="960" alt="Semestre atual, 2026-07-01 a 2026-12-18: 248 contribuições, 242 commits e 24 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=semestre#activity"><img src="./assets/period-semestre.svg" width="960" alt="Semestre atual, 2026-07-01 a 2026-12-19: 248 contribuições, 242 commits e 24 dias ativos." /></a></p>
 
 </details>
 
 <details>
 <summary>Ano atual · 300 contribuições · 292 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=ano#activity"><img src="./assets/period-ano.svg" width="960" alt="Ano atual, 2026-01-01 a 2026-12-18: 300 contribuições, 292 commits e 40 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=ano#activity"><img src="./assets/period-ano.svg" width="960" alt="Ano atual, 2026-01-01 a 2026-12-19: 300 contribuições, 292 commits e 40 dias ativos." /></a></p>
 
 </details>
 
