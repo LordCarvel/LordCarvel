@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:30:29.871895-03:00",
+  "updated_at": "2026-12-21T07:53:08.031484-03:00",
   "profile": {
     "name": "Carvel",
     "role": "Desenvolvimento backend com Java",
@@ -68,7 +68,7 @@
     "mes": {
       "label": "Mês atual",
       "start": "2026-12-01",
-      "end": "2026-12-20",
+      "end": "2026-12-21",
       "contributions": 2,
       "commits": 1,
       "active_days": 1,
@@ -152,6 +152,10 @@
         {
           "date": "2026-12-20",
           "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
         }
       ],
       "repositories": [
@@ -170,7 +174,7 @@
     "bimestre": {
       "label": "Bimestre atual",
       "start": "2026-11-01",
-      "end": "2026-12-20",
+      "end": "2026-12-21",
       "contributions": 60,
       "commits": 58,
       "active_days": 6,
@@ -374,6 +378,10 @@
         {
           "date": "2026-12-20",
           "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
         }
       ],
       "repositories": [
@@ -402,7 +410,7 @@
     "semestre": {
       "label": "Semestre atual",
       "start": "2026-07-01",
-      "end": "2026-12-20",
+      "end": "2026-12-21",
       "contributions": 248,
       "commits": 242,
       "active_days": 24,
@@ -1098,6 +1106,10 @@
         {
           "date": "2026-12-20",
           "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
         }
       ],
       "repositories": [
@@ -1141,7 +1153,7 @@
     "ano": {
       "label": "Ano atual",
       "start": "2026-01-01",
-      "end": "2026-12-20",
+      "end": "2026-12-21",
       "contributions": 300,
       "commits": 292,
       "active_days": 40,
@@ -2561,6 +2573,10 @@
         {
           "date": "2026-12-20",
           "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
         }
       ],
       "repositories": [
@@ -3020,6 +3036,6 @@
         "minutes": 0
       }
     ],
-    "updated_at": "2026-12-20T21:30:29.871895-03:00"
+    "updated_at": "2026-12-21T07:53:08.031484-03:00"
   }
 }
