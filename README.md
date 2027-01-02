@@ -28,28 +28,28 @@
 <details>
 <summary>Mês atual · 0 contribuições · 0 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=mes#activity"><img src="./assets/period-mes.svg" width="960" alt="Mês atual, 2027-01-01 a 2027-01-01: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=mes#activity"><img src="./assets/period-mes.svg" width="960" alt="Mês atual, 2027-01-01 a 2027-01-02: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
 
 </details>
 
 <details>
 <summary>Bimestre atual · 0 contribuições · 0 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=bimestre#activity"><img src="./assets/period-bimestre.svg" width="960" alt="Bimestre atual, 2027-01-01 a 2027-01-01: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=bimestre#activity"><img src="./assets/period-bimestre.svg" width="960" alt="Bimestre atual, 2027-01-01 a 2027-01-02: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
 
 </details>
 
 <details>
 <summary>Semestre atual · 0 contribuições · 0 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=semestre#activity"><img src="./assets/period-semestre.svg" width="960" alt="Semestre atual, 2027-01-01 a 2027-01-01: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=semestre#activity"><img src="./assets/period-semestre.svg" width="960" alt="Semestre atual, 2027-01-01 a 2027-01-02: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
 
 </details>
 
 <details>
 <summary>Ano atual · 0 contribuições · 0 commits</summary>
 
-<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=ano#activity"><img src="./assets/period-ano.svg" width="960" alt="Ano atual, 2027-01-01 a 2027-01-01: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
+<p align="center"><a href="https://lordcarvel.github.io/LordCarvel/?period=ano#activity"><img src="./assets/period-ano.svg" width="960" alt="Ano atual, 2027-01-01 a 2027-01-02: 0 contribuições, 0 commits e 0 dias ativos." /></a></p>
 
 </details>
 

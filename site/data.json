@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:43:47.880055-03:00",
+  "updated_at": "2027-01-02T07:36:38.746667-03:00",
   "profile": {
     "name": "Carvel",
     "role": "Desenvolvimento backend com Java",
@@ -68,13 +68,17 @@
     "mes": {
       "label": "Mês atual",
       "start": "2027-01-01",
-      "end": "2027-01-01",
+      "end": "2027-01-02",
       "contributions": 0,
       "commits": 0,
       "active_days": 0,
       "days": [
         {
           "date": "2027-01-01",
+          "count": 0
+        },
+        {
+          "date": "2027-01-02",
           "count": 0
         }
       ],
@@ -88,13 +92,17 @@
     "bimestre": {
       "label": "Bimestre atual",
       "start": "2027-01-01",
-      "end": "2027-01-01",
+      "end": "2027-01-02",
       "contributions": 0,
       "commits": 0,
       "active_days": 0,
       "days": [
         {
           "date": "2027-01-01",
+          "count": 0
+        },
+        {
+          "date": "2027-01-02",
           "count": 0
         }
       ],
@@ -108,13 +116,17 @@
     "semestre": {
       "label": "Semestre atual",
       "start": "2027-01-01",
-      "end": "2027-01-01",
+      "end": "2027-01-02",
       "contributions": 0,
       "commits": 0,
       "active_days": 0,
       "days": [
         {
           "date": "2027-01-01",
+          "count": 0
+        },
+        {
+          "date": "2027-01-02",
           "count": 0
         }
       ],
@@ -128,13 +140,17 @@
     "ano": {
       "label": "Ano atual",
       "start": "2027-01-01",
-      "end": "2027-01-01",
+      "end": "2027-01-02",
       "contributions": 0,
       "commits": 0,
       "active_days": 0,
       "days": [
         {
           "date": "2027-01-01",
+          "count": 0
+        },
+        {
+          "date": "2027-01-02",
           "count": 0
         }
       ],
@@ -549,6 +565,6 @@
         "minutes": 0
       }
     ],
-    "updated_at": "2027-01-01T18:43:47.880055-03:00"
+    "updated_at": "2027-01-02T07:36:38.746667-03:00"
   }
 }
